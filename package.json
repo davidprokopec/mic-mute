@@ -31,8 +31,8 @@
       "mode": "no-view"
     },
     {
-      "name": "toggle-microphone-on-off",
-      "title": "Microphone Status",
+      "name": "toggle-microphone-display-on-off",
+      "title": "Microphone Status Menu Bar",
       "description": "Show microphone status in menu bar",
       "mode": "menu-bar"
     }
